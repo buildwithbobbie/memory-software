@@ -4,6 +4,7 @@
 
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-36d399">
+  <a href="https://github.com/buildwithbobbie/memory-software/actions/workflows/validate.yml"><img alt="CI" src="https://github.com/buildwithbobbie/memory-software/actions/workflows/validate.yml/badge.svg"></a>a>
   <img alt="Release: 0.1.0 candidate" src="https://img.shields.io/badge/release-0.1.0%20candidate-818cf8">
   <img alt="Standard: Agent Skills" src="https://img.shields.io/badge/Agent%20Skills-portable-818cf8">
   <img alt="Skill runtime dependencies: none" src="https://img.shields.io/badge/skill%20dependencies-none-36d399">
