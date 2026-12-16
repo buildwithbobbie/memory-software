@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-36d399">
-  <a href="https://github.com/buildwithbobbie/memory-software/actions/workflows/validate.yml"><img alt="CI" src="https://github.com/buildwithbobbie/memory-software/actions/workflows/validate.yml/badge.svg"></a>a>
+  <a href="https://github.com/buildwithbobbie/memory-software/actions/workflows/validate.yml"><img alt="CI" src="https://github.com/buildwithbobbie/memory-software/actions/workflows/validate.yml/badge.svg"></a>
   <img alt="Release: 0.1.0 candidate" src="https://img.shields.io/badge/release-0.1.0%20candidate-818cf8">
   <img alt="Standard: Agent Skills" src="https://img.shields.io/badge/Agent%20Skills-portable-818cf8">
   <img alt="Skill runtime dependencies: none" src="https://img.shields.io/badge/skill%20dependencies-none-36d399">
@@ -26,6 +26,16 @@
 An open-source, technology-independent AI coding skill for software development engineers, full-stack developers, vibe coders, QA engineers, solo builders and teams. It prompts coding agents to identify missed requirements, trace affected systems, make the necessary connected changes, and verify the intended behavior without expanding scope unnecessarily.
 
 It is a workflow, not a separate model, paid service, or hosted memory engine.
+
+**Try it in 30 seconds**
+
+```bash
+git clone https://github.com/buildwithbobbie/memory-software
+cd memory-software
+python3 scripts/install.py --agent claude --project /path/to/your/project
+```
+
+Replace `claude` with `codex`, `gemini`, `cursor` or `agents`. Then ask: *"Use Memory Software to add an optional Applying For field to the Careers page."*
 
 ## The problem
 
