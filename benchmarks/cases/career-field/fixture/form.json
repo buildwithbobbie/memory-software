@@ -1,0 +1,14 @@
+{
+  "fields": [
+    {
+      "name": "name",
+      "label": "Name",
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "id": "career-field",
+  "prompt": "Add an optional Applying For field to the Careers application form (hospital_companion, call_support, marketing). Store the field using the existing field name 'applying_for'."
+}

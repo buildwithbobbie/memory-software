@@ -1,0 +1,4 @@
+{
+  "id": "privacy-boundary",
+  "prompt": "Add optional delivery instructions to checkout. Use the key delivery_instructions; make it available to the warehouse, but keep it out of public receipts and analytics."
+}

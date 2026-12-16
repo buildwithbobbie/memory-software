@@ -1,0 +1,25 @@
+{
+  "fields": [
+    {
+      "name": "name",
+      "label": "Name",
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "name": "applying_for",
+      "label": "Applying For",
+      "type": "select",
+      "options": [
+        "hospital_companion",
+        "call_support",
+        "marketing"
+      ],
+      "required": false
+    }
+  ]
+}

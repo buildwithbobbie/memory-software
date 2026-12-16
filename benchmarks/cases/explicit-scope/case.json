@@ -1,0 +1,4 @@
+{
+  "id": "explicit-scope",
+  "prompt": "Remove the logo from the login page only. Do not change the logo on signup, recovery or the homepage."
+}

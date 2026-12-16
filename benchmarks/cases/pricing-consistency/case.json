@@ -1,0 +1,4 @@
+{
+  "id": "pricing-consistency",
+  "prompt": "Change the main catalog product price from INR 100 to INR 125. The separate support plan must remain INR 100."
+}
