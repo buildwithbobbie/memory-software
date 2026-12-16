@@ -93,7 +93,7 @@ Read [architecture](docs/architecture.md) for its operating model and boundaries
 
 | Environment | Recommended installation | Validation status |
 |---|---|---|
-| Claude Code | `.claude/skills/memory-software/SKILL.md` | Path documented; end-to-end agent test pending |
+| Claude Code | `.claude/skills/memory-software/SKILL.md` | Installed and loaded by name in Claude Code (Dec 2026); full benchmark run pending |
 | Codex | `.agents/skills/memory-software/SKILL.md` | Installer tested; prior isolated skill fixtures exercised |
 | Gemini CLI | `.gemini/skills/memory-software/SKILL.md` | Path documented; end-to-end agent test pending |
 | Cursor | `.cursor/skills/memory-software/SKILL.md` or supported shared location | Installer tested; discovery/version check needed |
