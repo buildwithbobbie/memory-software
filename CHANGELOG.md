@@ -8,4 +8,4 @@
 - Five synthetic benchmark cases and 28 objective checks; local calibration and scoring tools.
 - Contribution, security, architecture, use-case and roadmap documentation; CI workflow and issue templates.
 
-Full cross-agent A/B benchmarking and broader technology coverage remain pending. The release is prepared for publication, not already published.
+Full cross-agent A/B benchmarking and broader technology coverage remain pending. Published on GitHub as release v0.1.0 on 2026-12-16.
